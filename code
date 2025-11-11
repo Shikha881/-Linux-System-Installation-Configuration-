@@ -1,0 +1,10 @@
+# View network interfaces ifconfig 
+ 
+# Set hostname sudo hostnamectl set-hostname linux-server 
+ 
+# Update repositories and packages sudo apt update && sudo apt upgrade -y 
+ 
+# Install additional tools 
+sudo apt install net-tools vim curl git -y 
+ 
+# Check system information cat /etc/os-release 
